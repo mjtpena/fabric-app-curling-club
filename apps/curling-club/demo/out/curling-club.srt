@@ -1,0 +1,51 @@
+1
+00:00:03,206 --> 00:00:07,465
+Winter office tournaments usually stall after round one. Curling
+
+2
+00:00:07,465 --> 00:00:11,126
+Club runs a Swiss-system tournament on a curling house.
+
+3
+00:00:12,159 --> 00:00:17,281
+Each granite stone is an entrant, positioned from the button by rating
+
+4
+00:00:17,281 --> 00:00:22,329
+rank. Switching to Points or Upsets slides the stones across the ice.
+
+5
+00:00:23,141 --> 00:00:26,843
+The Today panel surfaces boards awaiting confirmation,
+
+6
+00:00:26,843 --> 00:00:29,791
+overdue games, and upsets with chalk marks.
+
+7
+00:00:30,595 --> 00:00:34,585
+Switching the view to Player highlights your own stone and active pairing.
+
+8
+00:00:35,390 --> 00:00:38,369
+On the Scoreboard, results only count toward
+
+9
+00:00:38,369 --> 00:00:41,280
+points and Elo after the opponent confirms.
+
+10
+00:00:42,081 --> 00:00:44,987
+In the Rink, setting fewer rounds than
+
+11
+00:00:44,987 --> 00:00:49,041
+ceil(log2 N) triggers the recommended rounds warning.
+
+12
+00:00:49,844 --> 00:00:52,673
+Standings stay in lockstep with the House,
+
+13
+00:00:52,673 --> 00:00:56,714
+complete with Buchholz cut-1 and Sonneborn–Berger tiebreaks.
